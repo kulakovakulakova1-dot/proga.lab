@@ -9,7 +9,7 @@
 ![alt text](image-2.png)
 
 ![alt text](image-3.png)
-На оценку 3:
+## На оценку 3:
 1. Используйте git status, чтобы узнать, на какой ветке вы находитесь.
 ![alt text](image-4.png)
 2. Как выглядит git log? 
@@ -44,7 +44,9 @@
 ![alt text](image-18.png)
 17.  Запушим на удаленный репо (git push) 
 ![alt text](image-19.png)
-Ветки.  
+
+<!-- break -->
+## Ветки.  
 1. Используйте git branch mybranch (или git checkout -b mybranch), чтобы 
 создать новую ветку с именем mybranch. 
 ![alt text](image-20.png)
@@ -60,20 +62,30 @@
 продолжить. 
 6. Создайте файл с именем file1.txt и своим именем. 
 ![alt text](image-24.png)
-7. Добавьте файл и закоммитьте это изменение. ![alt text](image-25.png)
+7. Добавьте файл и закоммитьте это изменение. 
+![alt text](image-25.png)
 8. Используйте git log --oneline --graph, чтобы увидеть, что ваша ветка 
 указывает на новый коммит. 
-1. Вернитесь к ветке с именем master. 
-2.  Используйте git log --oneline --graph, что изменилось? 
-3.  Создайте новый файл с именем file2.txt и закоммитьте его. 
-4.  Используйте git log --oneline --graph --all, чтобы увидеть, что ваша ветка 
-указывает на новый коммит, и что теперь у двух веток разные коммиты. 
-1.  Переключитесь на вашу ветку mybranch. 
-2.  Наш file2.txt пропал? 
-3.  Используйте git diff mybranch master, чтобы увидеть разницу между 
+![alt text](image-26.png)
+9. Вернитесь к ветке с именем main 
+![alt text](image-27.png). 
+10.   Используйте git log --oneline --graph, что изменилось?
+Изменилась текущая ветка
+![alt text](image-27.png). 
+11.   Создайте новый файл с именем file2.txt и закоммитьте его. 
+![alt text](image-29.png). 
+12.   Используйте git log --oneline --graph --all, чтобы увидеть, что ваша ветка 
+указывает на новый коммит, и что теперь у двух веток разные коммиты.
+![alt text](image-28.png). 
+13.   Переключитесь на вашу ветку mybranch. 
+![alt text](image-31.png)
+14.   Наш file2.txt пропал? Да, видно только файл file2.txt
+![alt text](image-33.png)
+15.    Используйте git diff mybranch master, чтобы увидеть разницу между 
 двумя ветками. 
-1.   Добавить текстовый документ со скриншотами в ветку mybranch. 
+![alt text](image-32.png)
+16.     Добавить текстовый документ со скриншотами в ветку mybranch. 
 Закоммитить и запушить на удаленный репо ветку mybranch (git push -u 
 origin mybranch) 
-1.   Убедиться, что в github.com две ветки master и mybranch. Не забыть 
+17.     Убедиться, что в github.com две ветки master и mybranch. Не забыть 
 запушить изменения master ветки в master
