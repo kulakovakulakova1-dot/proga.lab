@@ -11,3 +11,11 @@ void bubble_sort(int arr[], int n) {
         }
     }
 }
+int main() {
+    int a[] = {4, 0};
+    int n = sizeof(a) / sizeof(a[0]);
+    
+    bubble_sort(a, n);
+    
+    return 0;
+}
