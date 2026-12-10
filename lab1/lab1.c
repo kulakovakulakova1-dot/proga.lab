@@ -5,7 +5,6 @@ int main() {
     if (scanf("%d", &year) != 1) {
         return 1;
     }
-
     if (year % 400 == 0) {
         printf("YES\n");
     } else if (year % 100 == 0) {
