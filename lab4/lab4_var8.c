@@ -12,7 +12,6 @@ int FindFirstZeroBitRight(int a) {
 
     return -1;
 }
-
 int main() {
     int number;
     printf("Введите целое число: ");
