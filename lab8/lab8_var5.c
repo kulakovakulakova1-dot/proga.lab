@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include <time.h>
 #include <unistd.h>
-
 //материалы
 #define EMPTY 0 //пусто
 #define SAND 1 // песок
