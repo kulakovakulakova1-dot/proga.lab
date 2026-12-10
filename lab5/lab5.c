@@ -13,7 +13,6 @@ int main() {
     for (int i = 0; i < 2 * N; i++) {
         complex[i] = (rand() % 65536) - 32768;
 }
-
     printf("Отсчёты сигнала:\n");
     for (int i = 0; i < N; i++) {
         printf("s[%d] = %.1f + j*(%.1f)\n", i, (double)complex[2 * i],       (double)complex[2 * i + 1]);
