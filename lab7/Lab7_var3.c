@@ -10,7 +10,6 @@ void count_letters(const char *str, int *count_array) {
         }
     }
 }
-
 bool is_anagram(const char *str1, const char *str2) {
     int count1[26] = {0};
     int count2[26] = {0};
