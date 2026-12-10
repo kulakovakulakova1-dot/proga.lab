@@ -3,7 +3,6 @@
 #include <math.h>
 
 #define EPS 1e-9
-
 // Функция для вычисления определителя матрицы N*N методом Гаусса
 double determinant(int n, double matrix[n][n]) {
     double mat[n][n];
