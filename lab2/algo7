@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int a, n = 2, flag = 0;
+    scanf("%d", &a);
+
+    while (a % n != 0) {
+        n++;
+        if (n == a) {
+            flag = 1;
+            break;
+        }
+    }
+
+    if (flag == 1) {
+        puts("1");
+    } else {
+        puts("0");
+    }
+
+    return 0;
+}
